@@ -24,6 +24,9 @@ AI Living World is an AI-powered multi-agent simulation project designed to mode
 - Multi-Agent Systems
 - Streamlit
 
+## Live Demo
+[AI Living World – Live Website](https://ai-living-world.vercel.app/)
+
 ## Project Documents
 - AI Living World Project Report
 - Main Project PDF
